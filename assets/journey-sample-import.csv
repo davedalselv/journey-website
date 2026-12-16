@@ -1,0 +1,8 @@
+date,dose_mg,weight_kg,symptoms,symptom_strength
+2026-11-29,0.5,88.3,Nausea,mild
+2026-11-22,0.5,88.9,,
+2026-11-15,0.5,89.8,Constipation,moderate
+2026-11-08,0.25,90.2,,
+2026-11-01,0.25,91.1,,
+2026-10-25,0.25,91.6,Nausea,mild
+2026-10-18,0.25,92.4,,
